@@ -2,12 +2,12 @@
 
 int main(void)
 {
-    float amount =  0.0f;
+    float amount = 0.0f;
 
-    printf("Enter an amount in dollars-and-cents : ");
+    printf("Enter an amount: ");
     scanf("%f", &amount);
 
-    printf("With tax added : $%.2f", amount * (1 + 0.05));
+    printf("With tax added : $%.2f", amount * 1.05);
 
     return 0;
 

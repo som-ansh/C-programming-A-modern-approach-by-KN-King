@@ -4,12 +4,14 @@
 
 int main(void)
 {
-    int x = 0;
+    int x = 0, value = 0 ;
 
-    printf("Enter the value of x : ");
+    printf("Enter the value of x: ");
     scanf("%d", &x);
 
-    printf("The value of the polynomial: %d", ((((3*x + 2) * x-5) * x-1) * x+7) * x-6);
+    value = ((((3*x + 2)*x - 5)*x - 1)*x + 7)*x - 6;
+    
+    printf("Value of the polynomial: %d", value);
 
     return 0;
 }
