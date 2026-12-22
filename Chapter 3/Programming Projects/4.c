@@ -2,12 +2,12 @@
 
 int main(void)
 {
-    int first_digits, second_digits, third_digits;
+    int number_part_1, number_part_2, number_part_3;
 
     printf("Enter phone number [(xxx) xxx-xxxx] : ");
-    scanf(" (%d) %d-%d", &first_digits, &second_digits, &third_digits);
+    scanf("(%d) %d-%d", &number_part_1, &number_part_2, &number_part_3);
 
-    printf("You entered: %d.%d.%d", first_digits, second_digits, third_digits);
+    printf("You entered %d.%d.%d", number_part_1, number_part_2, number_part_3);
 
     return 0;
 }

@@ -2,14 +2,16 @@
 
 int main(void)
 {
-    int gs1_prefix, group_identifier, publisher_code, item_number, check_digit;
+   int gs1_prefix, group_identifier, publisher_code, item_number, check_digit;
 
-    printf("Enter ISBN : ");
-    scanf("%d-%d-%d-%d-%d", &gs1_prefix, &group_identifier, &publisher_code, &item_number, &check_digit);
+   printf("Enter ISBN: ");
+   scanf("%d-%d-%d-%d-%d", &gs1_prefix, &group_identifier, &publisher_code, &item_number, &check_digit);
 
+   printf("GS1 prefix: %d\n",gs1_prefix);
+   printf("Group identifier: %d\n",group_identifier);
+   printf("Publisher code: %d\n", publisher_code);
+   printf("Item number: %d\n", item_number);
+   printf("Check digit: %d", check_digit);
 
-    printf("GS1 Prefix : %d\nGroup Identifier : %d\nPublisher Code : %d\nItem Number : %d\nCheck Digit : %d", gs1_prefix, group_identifier, publisher_code, item_number, check_digit);
-
-    return 0;
-
+   return 0;
 }
